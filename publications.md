@@ -7,6 +7,12 @@ title: Publications
 # Publications
 
 ## 2026
+
+* <a href="/assets/pubs/Ecology Letters - 2026 - Moutouama - Aridity and Herbivory Shape Demographic Benefits of Fungal Endophytes in Cool‐Season.pdf"> Moutouama J.K., <b>Fowler J.C.</b>, Gough A., Martin J., Oxley C., Schrader K., Williams K., Miller T.E.X. (2026). Aridity and herbivory shape demographic benefits of fungal endophytes in cool-season grasses. *Ecology Letters*. https://doi.org/10.1111/ele.70494.
+
+* <a href="/assets/pubs/Methods Ecol Evol - 2026 - Ellner - Challenging and diagnosing structured population models by testing predictions from.pdf"> Ellner S.P., Snyder R.E.,  Blumstein D.T.,  Childs D.Z., <b>Fowler J.C.</b>, Hernández C.M., Martin J.G.A.,  Paniw M., Vindenes Y. (2026). Challenging and diagnosing structured population models by testing predictions from stochastic demography. *Methods in Ecol. & Evol.*. https://doi.org/10.1111/2041-210x.70337
+
+
 * <a href="/assets/pubs/Li_et_al_NatEcoEvo_2026.pdf"> Li, V. W.,  <b>Fowler, J. C.</b>, David, A. S., Strauss, S. Y., Searcy, C. A., Afkhami, M. E. (2026). Climate variability disrupts microbial mutualism-driven population persistence. *Nature Ecol. & Evol*. https://doi.org/10.1038/s41559-025-02943-w.
 
 
